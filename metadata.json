@@ -1,0 +1,6 @@
+{
+  "name": "AI人格测试",
+  "description": "深度解析你的性格基因，匹配专属AI助手。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

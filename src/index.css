@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-surface-variant: #e1e2e7;
+  --color-on-secondary-fixed-variant: #1c4f41;
+  --color-on-secondary-container: #3a6c5d;
+  --color-on-surface-variant: #444653;
+  --color-primary-fixed-dim: #b9c3ff;
+  --color-tertiary-container: #a594ad;
+  --color-surface-tint: #3e55be;
+  --color-on-primary: #ffffff;
+  --color-surface-container-high: #e7e8ed;
+  --color-on-tertiary: #ffffff;
+  --color-on-surface: #191c1f;
+  --color-tertiary-fixed-dim: #d3c0db;
+  --color-secondary-fixed-dim: #9dd1bf;
+  --color-on-secondary: #ffffff;
+  --color-surface-container-highest: #e1e2e7;
+  --color-on-error: #ffffff;
+  --color-inverse-surface: #2e3134;
+  --color-error: #ba1a1a;
+  --color-surface-bright: #f8f9fe;
+  --color-surface-container: #eceef3;
+  --color-primary-container: #7c92ff;
+  --color-tertiary: #685970;
+  --color-surface: #f8f9fe;
+  --color-background: #f8f9fe;
+  --color-surface-dim: #d8dadf;
+  --color-primary: #3e55be;
+  --color-tertiary-fixed: #efdcf7;
+  --color-on-error-container: #93000a;
+  --color-outline-variant: #c5c5d5;
+  --color-on-primary-container: #00238e;
+  --color-on-background: #191c1f;
+  --color-outline: #757684;
+  --color-secondary: #366758;
+  --color-inverse-primary: #b9c3ff;
+  --color-primary-fixed: #dee1ff;
+  --color-on-primary-fixed: #001258;
+  --color-on-tertiary-fixed-variant: #4f4257;
+  --color-on-primary-fixed-variant: #223ba5;
+  --color-on-tertiary-container: #3a2d42;
+  --color-secondary-fixed: #b9eedb;
+  --color-on-tertiary-fixed: #22172a;
+  --color-inverse-on-surface: #eff0f5;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-secondary-fixed: #002018;
+  --color-error-container: #ffdad6;
+  --color-secondary-container: #b6ebd8;
+  --color-surface-container-low: #f2f3f8;
+
+  --font-display-lg: "Hanken Grotesk", sans-serif;
+  --font-label-md: "Hanken Grotesk", sans-serif;
+  --font-headline-md: "Hanken Grotesk", sans-serif;
+  --font-body-lg: "Hanken Grotesk", sans-serif;
+  --font-label-sm: "Hanken Grotesk", sans-serif;
+  --font-headline-lg: "Hanken Grotesk", sans-serif;
+  --font-body-md: "Hanken Grotesk", sans-serif;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8f9fe;
+  background-image: linear-gradient(rgba(185, 195, 255, 0.15) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(185, 195, 255, 0.15) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: center center;
+}
+
+/* Hide scrollbar completely across all browsers on all elements */
+* {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+*::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Custom Radio Button Styles */
+.option-radio {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 24px;
+  height: 24px;
+  border: 1px solid #c5c5d5; /* outline-variant */
+  border-radius: 50%;
+  background-color: white;
+  outline: none;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  flex-shrink: 0;
+}
+
+.option-radio:checked {
+  border-color: #3e55be; /* primary */
+  background-color: #dee1ff; /* primary-fixed */
+}
+
+.option-radio:checked::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #3e55be; /* primary */
+}
+
+.option-card {
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.option-card.selected {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-color: #3e55be; /* primary */
+  box-shadow: 0 0 0 1px #3e55be;
+}
+
+/* Floating Animation for Companion */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+      linear-gradient(to right, rgba(197, 197, 213, 0.1) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(197, 197, 213, 0.1) 1px, transparent 1px);
+}
+
+@keyframes gentle-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.5; }
+  50% { transform: scale(1.05); opacity: 0.8; }
+}
+.glow-effect {
+  animation: gentle-pulse 4s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.05); }
+}
+.animate-pulse-glow {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
